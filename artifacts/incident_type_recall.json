@@ -1,0 +1,22 @@
+{
+  "cpu": {
+    "positive_windows": 363,
+    "detected_windows": 353,
+    "recall": 0.972452
+  },
+  "lat": {
+    "positive_windows": 453,
+    "detected_windows": 453,
+    "recall": 1.0
+  },
+  "err": {
+    "positive_windows": 303,
+    "detected_windows": 303,
+    "recall": 1.0
+  },
+  "mem": {
+    "positive_windows": 603,
+    "detected_windows": 508,
+    "recall": 0.842454
+  }
+}

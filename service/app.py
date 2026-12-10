@@ -33,7 +33,7 @@ def score(payload: Payload):
     with LATENCY.time():
         x = np.asarray(payload.window,dtype=np.float32)
         if x.shape != (32,4):
-            raise HTTPException(400,"window must have shape 32x4")
+            raise HTTPException(422,"window must have shape 32x4")
         x = ((x-mean)/std).astype(np.float32)[None,:,:]
         reconstruction = session.run(None,{"window":x})[0]
         value = float(np.mean((reconstruction-x)**2))

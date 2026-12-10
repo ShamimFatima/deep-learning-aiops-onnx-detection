@@ -1,0 +1,41 @@
+{
+  "1": {
+    "pytorch": {
+      "p50_ms": 0.1143,
+      "p95_ms": 0.149,
+      "windows_per_second": 7813.97
+    },
+    "onnx": {
+      "p50_ms": 0.0305,
+      "p95_ms": 0.0458,
+      "windows_per_second": 30413.04
+    },
+    "max_output_difference": 8.344650268554688e-07
+  },
+  "64": {
+    "pytorch": {
+      "p50_ms": 0.1902,
+      "p95_ms": 7.8494,
+      "windows_per_second": 26455.77
+    },
+    "onnx": {
+      "p50_ms": 0.0907,
+      "p95_ms": 0.1861,
+      "windows_per_second": 497849.48
+    },
+    "max_output_difference": 0.0
+  },
+  "256": {
+    "pytorch": {
+      "p50_ms": 0.2881,
+      "p95_ms": 2.337,
+      "windows_per_second": 262859.48
+    },
+    "onnx": {
+      "p50_ms": 0.2227,
+      "p95_ms": 0.2588,
+      "windows_per_second": 1143255.04
+    },
+    "max_output_difference": 0.0
+  }
+}
